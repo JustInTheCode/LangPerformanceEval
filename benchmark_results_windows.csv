@@ -1,0 +1,49 @@
+App,Metric,Mean,Min,Max,Total
+DotNetWorkloadJitApp.exe,Startup Time (ms),29,27,36,N/A
+DotNetWorkloadAotApp.exe,Startup Time (ms),14,12,20,N/A
+GolangWorkloadApp.exe,Startup Time (ms),13,12,15,N/A
+RustWorkloadApp.exe,Startup Time (ms),11,10,17,N/A
+DotNetLightJitApp.exe,Startup Time (ms),39,36,51,N/A
+DotNetLightAotApp.exe,Startup Time (ms),13,12,15,N/A
+GolangLightApp.exe,Startup Time (ms),10,9,11,N/A
+RustLightApp.exe,Startup Time (ms),9,8,12,N/A
+DotNetWorkloadJitApp.exe,Execution Time (ms),5191,4992,5335,N/A
+DotNetWorkloadAotApp.exe,Execution Time (ms),5325,5117,5495,N/A
+GolangWorkloadApp.exe,Execution Time (ms),6529,6294,6694,N/A
+RustWorkloadApp.exe,Execution Time (ms),5080,4879,5480,N/A
+DotNetLightJitApp.exe,Execution Time (ms),4,3,4,N/A
+DotNetLightAotApp.exe,Execution Time (ms),0,0,1,N/A
+GolangLightApp.exe,Execution Time (ms),0,0,0,N/A
+RustLightApp.exe,Execution Time (ms),0,0,0,N/A
+DotNetWorkloadJitApp.exe,Total Time (ms),5220,5020,5364,N/A
+DotNetWorkloadAotApp.exe,Total Time (ms),5339,5130,5515,N/A
+GolangWorkloadApp.exe,Total Time (ms),6542,6307,6706,N/A
+RustWorkloadApp.exe,Total Time (ms),5091,4889,5491,N/A
+DotNetLightJitApp.exe,Total Time (ms),42,40,55,N/A
+DotNetLightAotApp.exe,Total Time (ms),13,12,15,N/A
+GolangLightApp.exe,Total Time (ms),10,9,11,N/A
+RustLightApp.exe,Total Time (ms),9,8,12,N/A
+DotNetWorkloadJitApp.exe, CPU Time (ms),5092,4890,5312,N/A
+DotNetWorkloadAotApp.exe, CPU Time (ms),5174,4953,5343,N/A
+GolangWorkloadApp.exe, CPU Time (ms),7114,6687,7515,N/A
+RustWorkloadApp.exe, CPU Time (ms),4910,4750,5296,N/A
+DotNetLightJitApp.exe, CPU Time (ms),33,15,62,N/A
+DotNetLightAotApp.exe, CPU Time (ms),6,0,46,N/A
+GolangLightApp.exe, CPU Time (ms),3,0,15,N/A
+RustLightApp.exe, CPU Time (ms),2,0,15,N/A
+DotNetWorkloadJitApp.exe,Peak Working Set (MiB),542.68,425.74,570.79,N/A
+DotNetWorkloadAotApp.exe,Peak Working Set (MiB),487.87,410.99,559.69,N/A
+GolangWorkloadApp.exe,Peak Working Set (MiB),553.76,510.74,610.43,N/A
+RustWorkloadApp.exe,Peak Working Set (MiB),380.61,380.48,380.79,N/A
+DotNetLightJitApp.exe,Peak Working Set (MiB),22.59,22.54,22.7,N/A
+DotNetLightAotApp.exe,Peak Working Set (MiB),9.14,9.13,9.16,N/A
+GolangLightApp.exe,Peak Working Set (MiB),5.64,5.58,5.71,N/A
+RustLightApp.exe,Peak Working Set (MiB),3.59,3.57,3.6,N/A
+DotNetWorkloadJitApp.exe,Binary Size (KiB),N/A,N/A,N/A,65965
+DotNetWorkloadAotApp.exe,Binary Size (KiB),N/A,N/A,N/A,2757
+GolangWorkloadApp.exe,Binary Size (KiB),N/A,N/A,N/A,3216
+RustWorkloadApp.exe,Binary Size (KiB),N/A,N/A,N/A,234
+DotNetLightJitApp.exe,Binary Size (KiB),N/A,N/A,N/A,65953
+DotNetLightAotApp.exe,Binary Size (KiB),N/A,N/A,N/A,2624
+GolangLightApp.exe,Binary Size (KiB),N/A,N/A,N/A,2741
+RustLightApp.exe,Binary Size (KiB),N/A,N/A,N/A,162

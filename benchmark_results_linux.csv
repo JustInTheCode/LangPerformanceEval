@@ -1,0 +1,49 @@
+App,Metric,Mean,Min,Max,Total
+DotNetWorkloadJitApp,Startup Time (ms),67,39,110,N/A
+DotNetWorkloadAotApp,Startup Time (ms),2,1,7,N/A
+GolangWorkloadApp,Startup Time (ms),2,1,4,N/A
+RustWorkloadApp,Startup Time (ms),1,0,2,N/A
+DotNetLightJitApp,Startup Time (ms),72,48,89,N/A
+DotNetLightAotApp,Startup Time (ms),1,1,8,N/A
+GolangLightApp,Startup Time (ms),1,0,27,N/A
+RustLightApp,Startup Time (ms),0,0,1,N/A
+DotNetWorkloadJitApp,Execution Time (ms),7870,7572,8308,N/A
+DotNetWorkloadAotApp,Execution Time (ms),8357,8066,9100,N/A
+GolangWorkloadApp,Execution Time (ms),9233,8911,9776,N/A
+RustWorkloadApp,Execution Time (ms),7532,7267,8017,N/A
+DotNetLightJitApp,Execution Time (ms),10,9,12,N/A
+DotNetLightAotApp,Execution Time (ms),1,1,1,N/A
+GolangLightApp,Execution Time (ms),0,0,0,N/A
+RustLightApp,Execution Time (ms),0,0,0,N/A
+DotNetWorkloadJitApp,Total Time (ms),7937,7623,8358,N/A
+DotNetWorkloadAotApp,Total Time (ms),8359,8067,9101,N/A
+GolangWorkloadApp,Total Time (ms),9235,8912,9778,N/A
+RustWorkloadApp,Total Time (ms),7533,7268,8019,N/A
+DotNetLightJitApp,Total Time (ms),82,58,98,N/A
+DotNetLightAotApp,Total Time (ms),2,2,9,N/A
+GolangLightApp,Total Time (ms),1,0,27,N/A
+RustLightApp,Total Time (ms),0,0,1,N/A
+DotNetWorkloadJitApp, CPU Time (ms),8150,7830,8610,N/A
+DotNetWorkloadAotApp, CPU Time (ms),8596,8280,9350,N/A
+GolangWorkloadApp, CPU Time (ms),10216,9770,10930,N/A
+RustWorkloadApp, CPU Time (ms),7523,7250,8000,N/A
+DotNetLightJitApp, CPU Time (ms),21,10,30,N/A
+DotNetLightAotApp, CPU Time (ms),0,0,0,N/A
+GolangLightApp, CPU Time (ms),0,0,0,N/A
+RustLightApp, CPU Time (ms),0,0,0,N/A
+DotNetWorkloadJitApp,Peak Working Set (MiB),507.16,490.61,529.19,N/A
+DotNetWorkloadAotApp,Peak Working Set (MiB),472.49,458.39,488.07,N/A
+GolangWorkloadApp,Peak Working Set (MiB),527.63,474.32,574.45,N/A
+RustWorkloadApp,Peak Working Set (MiB),410.14,376.95,450.47,N/A
+DotNetLightJitApp,Peak Working Set (MiB),32.54,30.99,35.15,N/A
+DotNetLightAotApp,Peak Working Set (MiB),8.74,8.31,11.02,N/A
+GolangLightApp,Peak Working Set (MiB),2.96,2.95,2.96,N/A
+RustLightApp,Peak Working Set (MiB),0.93,0.9,0.97,N/A
+DotNetWorkloadJitApp,Binary Size (KiB),N/A,N/A,N/A,65293
+DotNetWorkloadAotApp,Binary Size (KiB),N/A,N/A,N/A,3096
+GolangWorkloadApp,Binary Size (KiB),N/A,N/A,N/A,3125
+RustWorkloadApp,Binary Size (KiB),N/A,N/A,N/A,548
+DotNetLightJitApp,Binary Size (KiB),N/A,N/A,N/A,65281
+DotNetLightAotApp,Binary Size (KiB),N/A,N/A,N/A,2939
+GolangLightApp,Binary Size (KiB),N/A,N/A,N/A,2635
+RustLightApp,Binary Size (KiB),N/A,N/A,N/A,458
