@@ -43,7 +43,7 @@ namespace DotNetWorkload
                        LastName = Guid.NewGuid().ToString(),
                        Age = random.Next(1, 101),
                        Height = random.NextDouble() * 100,
-                       IsAdult = random.Next(0, 1) != 0,
+                       IsAdult = random.Next(0, 2) != 0,
                    };
         }
 
@@ -90,7 +90,7 @@ namespace DotNetWorkload
                        LastName = Guid.NewGuid().ToString(),
                        Age = random.Next(1, 101),
                        Height = random.NextDouble() * 100,
-                       IsAdult = random.Next(0, 1) != 0,
+                       IsAdult = random.Next(0, 2) != 0,
                    };
         }
 
