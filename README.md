@@ -14,7 +14,7 @@ This project was originally put together in early 2025.
 
 **Important caveats:**
 - This is a deliberately narrow benchmark. It only tests CPU-bound work and memory allocation to get a feel for baseline performance. It says nothing about I/O, networking, concurrency, etc., where the results could look completely different.
-- No performance tuning was applied. Collections aren't pre-sized, Rust doesn't use arena allocation, and .NET's GC isn't configured. The point was to compare baseline, out-of-the-box behavior.
+- No performance tuning was applied. Collections aren't pre-sized, Rust doesn't use arena allocation, and .NET's GC isn't configured. The point was to compare baseline, out-of-the-box behavior. The one exception is `malloc_trim()` in the Rust workload app on Linux, explained under [Interesting Findings](#interesting-findings).
 - Results were gathered on my Windows machine (native) and in a Debian-based Docker container (Linux) on the same machine. They are not meant to be reproducible across different hardware.
 
 ## What It Benchmarks
