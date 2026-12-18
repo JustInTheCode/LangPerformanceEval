@@ -16,6 +16,7 @@ This project was originally put together in early 2025.
 - This is a deliberately narrow benchmark. It only tests CPU-bound work and memory allocation to get a feel for baseline performance. It says nothing about I/O, networking, concurrency, etc., where the results could look completely different.
 - No performance tuning was applied. Collections aren't pre-sized, Rust doesn't use arena allocation, and .NET's GC isn't configured. The point was to compare baseline, out-of-the-box behavior. The one exception is `malloc_trim()` in the Rust workload app on Linux, explained under [Interesting Findings](#interesting-findings).
 - Results were gathered on my Windows machine (native) and in a Debian-based Docker container (Linux) on the same machine. They are not meant to be reproducible across different hardware.
+- Known issue: the .NET workload serializes empty JSON objects, because the person types use public fields and System.Text.Json skips fields by default. Go and Rust write full records, so the .NET results for that step are too favourable.
 
 ## What It Benchmarks
 
